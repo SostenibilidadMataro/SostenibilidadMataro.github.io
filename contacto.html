@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Ayuntamiento de Mataró</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="imagen-central">
+            <img src="multimedia/ayuntamiento_mataro.jpg" alt="Vista general del Ayuntamiento">
+        </div>
+
+        <div class="titulo-ayuntamiento">
+            <div class="contenedor centrado">
+                <img src="multimedia/escudo_mataro.png" alt="Escudo del Ayuntamiento de Mataró" class="escudo">
+                <h1>Ayuntamiento de Mataró<br><span class="subtitulo">Sostenibilidad y Transición Ecológica</span></h1>
+            </div>
+        </div>
+    </header>
+
+    <nav class="menu-principal">    
+            <ul class="contenedor">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="medidas.html">Medidas Ayuntamiento</a></li>
+                <li><a href="consejos.html">Consejos Ciudadanos</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="ue_agenda2030.html">UE y Agenda 2030</a></li>
+                <li><a href="contacto.html" class="activo">Contacto</a></li>
+            </ul>
+    </nav>
+
+   <main class="contenedor principal">
+    
+    <h2>Contacto y Denuncias</h2>
+
+    <div class="contacto-contenedor">
+        
+        <div class="contacto-columna">
+            <h3>Datos de contacto:</h3>
+            <p><strong>Dirección:</strong> La Riera, 48, 08301 Mataró.</p>
+            <p><strong>Teléfono:</strong> 93 758 21 00</p>
+            <p><strong>Email:</strong> sostenibilidad@mataro.cat</p>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2986.2951666149324!2d2.4418162307140077!3d41.541205899999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4b5215eb95adf%3A0xa2995028e8574aa1!2sAjuntament%20de%20Matar%C3%B3!5e0!3m2!1sca!2ses!4v1767714155443!5m2!1sca!2ses"  
+                width="100%" 
+                height="450" 
+                style="border:20;" 
+                loading="lazy">
+            </iframe>
+        </div>
+
+        <hr>
+
+        <div class="formulario-contacto">
+            <h3>Formulario de Denuncias</h3>
+            <p>Sube aquí tu denuncia o foto.</p>
+            <form>
+                <label>Nombre:</label>
+                <input type="text" name="nombre">
+
+                <label>Email:</label>
+                <input type="email" name="email">
+
+                <label>Tipo de denuncia:</label>
+                <select name="tipo">
+                    <option>Residuos</option>
+                    <option>Ruido</option>
+                    <option>Otros</option>
+                </select>
+
+                <label>Mensaje:</label>
+                <textarea name="mensaje" rows="4"></textarea>
+
+                <label>Subir archivo (Foto/PDF):</label>
+                <input type="file" name="archivo">
+
+                <br><br>
+                <input type="submit" value="Enviar Denuncia" class="boton">
+            </form>
+        </div>
+    </div>
+</main>
+
+    <footer class="pie-pagina">
+        <p>&copy; 2025 IES La Ferreria - Web Sostenible Mataró</p>
+        <p><a href="contacto.html">Contactar con el Ayuntamiento</a> | <a href="proximamente.html">Aviso Legal</a></p>
+    </footer>
+
+</body>
+</html>

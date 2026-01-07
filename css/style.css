@@ -1,0 +1,291 @@
+/* =========================================
+   1. VARIABLES Y CONFIGURACIÓN INICIAL
+   ========================================= */
+:root {
+    --color-primario: #006699;   /* Azul Mataró */
+    --color-secundario: #004d73; /* Azul oscuro */
+    --color-fondo: #f4f4f4;
+    --color-texto: #333;
+    --color-blanco: #ffffff;
+    --borde-suave: #ddd;
+}
+
+* {
+    box-sizing: border-box; /* Modelo de cajas */
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+/* =========================================
+   2. CLASES DE UTILIDAD Y LAYOUT GLOBAL
+   ========================================= */
+.contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.centrado {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.principal {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+.contenedor-flexible {
+    display: flex;
+    flex-wrap: wrap; /* Para que baje de línea si no cabe */
+    gap: 20px;
+    justify-content: space-between;
+}
+
+/* Títulos Globales */
+h2 {
+    color: var(--color-primario);
+    border-bottom: 2px solid var(--color-primario);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* =========================================
+   3. CABECERA (HEADER)
+   ========================================= */
+.imagen-central img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.titulo-ayuntamiento {
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+    padding: 20px;
+}
+
+.titulo-ayuntamiento .escudo {
+    height: 80px;
+    margin-right: 20px;
+}
+
+.titulo-ayuntamiento h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+.subtitulo {
+    font-size: 20px;
+    font-weight: normal; /**/
+}
+
+/* =========================================
+   4. NAVEGACIÓN (MENÚ)
+   ========================================= */
+.menu-principal {
+    background-color: var(--color-secundario);
+    position: sticky;
+    top: 0;
+    z-index: 1000; /*prio maxima, siempre pegado*/
+}
+
+.menu-principal ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    list-style: none; /*Quitar punto base.*/
+}
+
+.menu-principal a {
+    display: block;
+    padding: 15px 20px;
+    color: var(--color-blanco);
+    text-decoration: none; /*quitar subrallado*/
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+/*Animación de selección (Cambio de color)*/
+.menu-principal a:hover,
+.menu-principal a.activo {
+    background-color: var(--color-primario);
+}
+
+/* =========================================
+   5. CLASES REUTILIZABLES
+   ========================================= */
+/* Tarjetas (Usadas en Noticias, Artículos, Galería) */
+.tarjeta {
+    background: var(--color-blanco);
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--borde-suave);
+    flex: 1; /*ocupar todo el espacio que pueda de forma equitativa*/
+    min-width: 300px; /*ancho mínimo*/
+}
+
+/* Imágenes dentro de tarjetas */
+.imagen-medida {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* Botones */
+.boton {
+/* Pdte eliminar del html */
+}
+
+.boton-subir {
+} /* Pdte eliminar del html */
+
+/* Listas de Eventos */
+.lista-eventos {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-eventos li {
+    background: white;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-left: 5px solid var(--color-primario);
+}
+
+/* =========================================
+   6. FORMULARIOS (CONTACTO)
+   ========================================= */
+.contacto-contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.contacto-columna {
+    flex: 1;
+    min-width: 400px;
+}
+
+.formulario-contacto form {
+    background: var(--color-blanco);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.formulario-contacto label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.formulario-contacto input[type="text"],
+.formulario-contacto input[type="email"],
+.formulario-contacto select,
+.formulario-contacto textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* =========================================
+   7. ESTILOS ESPECÍFICOS POR PÁGINA
+   ========================================= */
+
+/* Galería */
+.tarjeta-galeria {
+    text-align: center;
+}
+
+.tarjeta-galeria img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Gráficos (Medidas) */
+.imagen-grafico {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.pie-foto {
+    text-align: center;
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 10px;
+}
+
+/* UE y Agenda 2030 */
+.indice-seccion {
+    background-color: var(--color-blanco);
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+}
+
+/* Listas de definición (UE Agenda 2030) */
+dt {
+    font-weight: bold;
+    color: var(--color-primario);
+    margin-top: 15px;
+}
+
+dd {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+/* =========================================
+   8. PIE DE PÁGINA (FOOTER)
+   ========================================= */
+.pie-pagina {
+    background-color: #333;
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+.pie-pagina a {
+    color: #4da6ff;
+    text-decoration: none;
+}
+
+/* =========================================
+   9. MEDIA QUERIES (RESPONSIVE)
+   ========================================= */
+@media (max-width: 768px) {
+    .menu-principal ul {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .titulo-ayuntamiento h1 {
+        font-size: 24px;
+    }
+    
+    .contenedor-flexible, 
+    .contacto-contenedor {
+        flex-direction: column;
+    }
+}
