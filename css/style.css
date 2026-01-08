@@ -2,7 +2,7 @@
    1. VARIABLES Y CONFIGURACIÓN INICIAL
    ========================================= */
 :root {
-    --color-primario: #006699;   /* Azul Mataró */
+    --color-primario: #006699;   /* Azul claro */
     --color-secundario: #004d73; /* Azul oscuro */
     --color-fondo: #f4f4f4;
     --color-texto: #333;
@@ -16,7 +16,7 @@
 
 body {
     margin: 0;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Segoe UI',Verdana, sans-serif;
     background-color: var(--color-fondo);
     color: var(--color-texto);
     line-height: 1.6;
@@ -89,11 +89,11 @@ h2 {
 
 .subtitulo {
     font-size: 20px;
-    font-weight: normal; /**/
+    font-weight: normal; 
 }
 
 /* =========================================
-   4. NAVEGACIÓN (MENÚ)
+   4. MENÚ DE NAVEGACIÓN
    ========================================= */
 .menu-principal {
     background-color: var(--color-secundario);
@@ -106,7 +106,7 @@ h2 {
     margin: 0;
     padding: 0;
     display: flex;
-    list-style: none; /*Quitar punto base.*/
+    list-style: none; /*quitar punto base*/
 }
 
 .menu-principal a {
@@ -127,7 +127,7 @@ h2 {
 /* =========================================
    5. CLASES REUTILIZABLES
    ========================================= */
-/* Tarjetas (Usadas en Noticias, Artículos, Galería) */
+/* Tarjetas (Para Noticias, Artículos, Galería) */
 .tarjeta {
     background: var(--color-blanco);
     padding: 20px;
@@ -140,18 +140,10 @@ h2 {
 /* Imágenes dentro de tarjetas */
 .imagen-medida {
     width: 100%;
-    height: auto;
+    height: auto; /*calcula la alt necesaria para no deformarse*/
     border-radius: 5px;
     margin-bottom: 10px;
 }
-
-/* Botones */
-.boton {
-/* Pdte eliminar del html */
-}
-
-.boton-subir {
-} /* Pdte eliminar del html */
 
 /* Listas de Eventos */
 .lista-eventos {
@@ -215,7 +207,7 @@ h2 {
 .tarjeta-galeria img {
     width: 100%;
     height: 200px;
-    object-fit: cover;
+    object-fit: cover; /*recorte para no deformar*/
     border-radius: 5px;
 }
 
@@ -223,14 +215,13 @@ h2 {
 .imagen-grafico {
     width: 100%;
     max-width: 800px;
-    height: auto;
     display: block;
     margin: 0 auto;
 }
 
 .pie-foto {
     text-align: center;
-    font-size: 0.9em;
+    font-size: 10px;
     color: #666;
     margin-top: 10px;
 }
@@ -255,6 +246,26 @@ dd {
     margin-bottom: 10px;
 }
 
+/* Tabla (UE Agenda 2030) */
+.tabla-agenda {
+    border: 1px solid black;
+    width: 100%;    
+    border-collapse: collapse; /*Juntar bordes*/
+}
+
+.tabla-agenda th {
+    font-weight: bold;                        
+    background-color: var(--color-primario);  
+    color: white;                            
+    padding: 10px;                           
+    text-align: left;                        
+}
+
+.tabla-agenda td, .tabla-agenda th {
+    border: 1px solid black;
+    padding: 8px;
+}
+
 /* =========================================
    8. PIE DE PÁGINA (FOOTER)
    ========================================= */
@@ -271,21 +282,3 @@ dd {
     text-decoration: none;
 }
 
-/* =========================================
-   9. MEDIA QUERIES (RESPONSIVE)
-   ========================================= */
-@media (max-width: 768px) {
-    .menu-principal ul {
-        flex-direction: column;
-        text-align: center;
-    }
-    
-    .titulo-ayuntamiento h1 {
-        font-size: 24px;
-    }
-    
-    .contenedor-flexible, 
-    .contacto-contenedor {
-        flex-direction: column;
-    }
-}
